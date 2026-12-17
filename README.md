@@ -5,6 +5,8 @@ A clean, lightweight To-Do List web application built with HTML, CSS, and JavaSc
 ## Live Demo
 [View Live on GitHub Pages](https://anshu100-git.github.io/todolist/)
 
+![Preview](preview.png)
+
 ## Tech Stack
 - HTML, CSS, JavaScript
 
